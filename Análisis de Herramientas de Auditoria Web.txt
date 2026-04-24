@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análisis de Herramientas de Auditoría Web</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #3498db;
+            --bg: #f4f7f6;
+            --card-bg: #ffffff;
+            --text: #333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background-color: var(--bg);
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: var(--card-bg);
+            padding: 40px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+
+        h1 { color: var(--primary); border-bottom: 2px solid var(--accent); padding-bottom: 10px; }
+        h2 { color: var(--accent); margin-top: 30px; }
+
+        .box {
+            border: 1px solid #ddd;
+            padding: 20px;
+            margin: 15px 0;
+            border-left: 5px solid var(--accent);
+            background: #fafafa;
+        }
+
+        .grid-links {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .link-card {
+            background: var(--primary);
+            color: white;
+            padding: 15px;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: transform 0.2s;
+        }
+
+        .link-card:hover { transform: translateY(-5px); background: var(--accent); }
+
+        .metrics-list { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        
+        a { color: var(--accent); text-decoration: none; font-size: 0.9em; font-style: italic; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Análisis de Herramientas de Auditoría Web</h1>
+    
+    <h2>¿Qué es una auditoría web?</h2>
+    <p>Una auditoría web es un proceso de evaluación y análisis exhaustivo para identificar oportunidades de mejora en usabilidad, diseño, SEO y ciberseguridad.</p>
+    <a href="https://www.linkedin.com/pulse/qu%C3%A9-es-una-auditor%C3%ADa-web-jos%C3%A9-luis-garc%C3%ADa-morato-polo" target="_blank">Fuente: LinkedIn - Auditoría Web</a>
+
+    <h2>Áreas clave</h2>
+    <div class="box">
+        <p>La usabilidad se enfoca en la facilidad de navegación y, crucialmente, en la <strong>velocidad de carga</strong>. Si una página es lenta, el usuario abandona antes de consumir el contenido.</p>
+        <a href="https://www.inboundcycle.com/diccionario-marketing-online/auditoria-pagina-web" target="_blank">Fuente: InboundCycle</a>
+    </div>
+
+    <h2>Beneficios</h2>
+    <div class="box">
+        <p>El análisis técnico permite auditar etiquetas HTML (títulos, metaetiquetas, canonical, h1-h6) proporcionando un informe detallado del estado técnico del sitio.</p>
+        <a href="https://seranking.com/es/website-audit.html" target="_blank">Fuente: SE Ranking</a>
+    </div>
+
+    <h2>Herramientas Recomendadas</h2>
+    <div class="grid-links">
+        <a href="https://pagespeed.web.dev/" class="link-card">Google PageSpeed</a>
+        <a href="https://analytics.google.com/" class="link-card">Google Analytics</a>
+        <a href="https://search.google.com/search-console/" class="link-card">Search Console</a>
+        <a href="https://ahrefs.com/site-audit" class="link-card">Ahrefs Site Audit</a>
+        <a href="https://pingdom.com/" class="link-card">Pingdom</a>
+        <a href="https://netpeaksoftware.com/" class="link-card">Netpeak Spider</a>
+        <a href="https://seranking.com/" class="link-card">SE Ranking</a>
+        <a href="https://semrush.com/" class="link-card">Semrush</a>
+    </div>
+
+    <h2>Google Lighthouse</h2>
+    <p>Herramienta automatizada de código abierto para medir rendimiento, accesibilidad y mejores prácticas SEO.</p>
+    
+    <h3>Métricas Principales</h3>
+    <div class="metrics-list">
+        <div><strong>FCP:</strong> First Contentful Paint</div>
+        <div><strong>TBT:</strong> Total Blocking Time</div>
+        <div><strong>Speed Index:</strong> Rendimiento visual</div>
+        <div><strong>LCP:</strong> Largest Contentful Paint</div>
+        <div><strong>CLS:</strong> Cumulative Layout Shift</div>
+    </div>
+    <br>
+    <a href="https://profile.es/blog/google-lighthouse-guia-completa/" target="_blank">Referencia: Guía completa Google Lighthouse</a>
+</div>
+
+</body>
+</html>
